@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-i18n="meta.title">Kasio IT | PC service and QR menus in Skopje</title>
+  <meta name="description" data-i18n-attr="content:meta.description" content="PC and laptop service, and QR menus for businesses in Skopje. Message us on WhatsApp.">
+  <meta name="theme-color" content="#080C14">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kasio IT | PC service and QR menus in Skopje">
+  <meta property="og:description" content="PC and laptop service, and QR menus for businesses in Skopje.">
+  <!-- Add og:url, og:image (assets/og-image.png) and rel=canonical as absolute URLs once the domain is final. -->
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="./design-tokens.css">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./i18n.js"></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <svg class="sprite" aria-hidden="true">
+    <symbol id="i-chat" viewBox="0 0 24 24">
+      <path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5Z"/>
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24">
+      <path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/>
+    </symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="18" height="18" rx="5"/>
+      <circle cx="12" cy="12" r="4"/>
+      <path d="M17.5 6.5h.01"/>
+    </symbol>
+    <symbol id="i-external" viewBox="0 0 24 24">
+      <path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+  <header class="site-header container">
+    <a class="brand" href="./">
+      <img class="brand__mark" src="./assets/kasio-logo.png" alt="" width="188" height="192">
+      <span class="brand__name">KASIO IT</span>
+    </a>
+    <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:a11y.language">
+      <button type="button" class="lang-switch__button" data-lang="en" aria-pressed="true" aria-label="EN, English">EN</button>
+      <button type="button" class="lang-switch__button" data-lang="sq" aria-pressed="false" aria-label="SQ, Shqip">SQ</button>
+      <button type="button" class="lang-switch__button" data-lang="mk" aria-pressed="false" aria-label="MK, Македонски">MK</button>
+    </div>
+  </header>
+
+  <div class="tabs container" role="tablist" aria-label="Services" data-i18n-attr="aria-label:a11y.tabs">
+    <button type="button" class="tabs__tab" role="tab" id="tab-pc" aria-controls="panel-pc" aria-selected="true" data-track="pc" data-hash="#pc-service">
+      <span data-i18n="nav.tab.pc">PC &amp; Laptop Service</span>
+    </button>
+    <button type="button" class="tabs__tab" role="tab" id="tab-qr" aria-controls="panel-qr" aria-selected="false" tabindex="-1" data-track="qr" data-hash="#qr-menus">
+      <span data-i18n="nav.tab.qr">QR Menus &amp; Web Apps</span>
+    </button>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+    <!-- Track A: PC and laptop service. Panel ids differ from the URL hashes so the browser never auto-scrolls. -->
+    <div class="panel" id="panel-pc" role="tabpanel" aria-labelledby="tab-pc">
+      <section class="hero container" aria-labelledby="pc-title">
+        <div class="hero__copy">
+          <h1 class="hero__title" id="pc-title" data-i18n="pc.hero.title">PC and laptop service in Skopje. Pay after you test it.</h1>
+          <p class="hero__lead" data-i18n="pc.hero.lead">Cleaning, fresh thermal paste, Windows and Office setup. You get the price before we start.</p>
+          <div class="actions">
+            <a class="button button--primary desktop-only" data-wa="wa.general.pc" href="https://wa.me/38975221452" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chat"/></svg>
+              <span data-i18n="common.whatsapp">Message on WhatsApp</span>
+            </a>
+            <a class="button" href="viber://chat?number=%2B38975221452">
+              <svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i-phone"/></svg>
+              <span>Viber</span>
+            </a>
+            <a class="button" href="https://ig.me/m/kasio_it" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i-instagram"/></svg>
+              <span>Instagram DM</span>
+            </a>
+          </div>
+        </div>
+
+        <dl class="terms">
+          <div class="terms__row terms__row--lead">
+            <dt data-i18n="pc.terms.upfront.label">Upfront</dt>
+            <dd class="price" data-i18n="pc.terms.upfront.value" data-mkd="0" data-eur="0">0 MKD / €0</dd>
+          </div>
+          <div class="terms__row">
+            <dt data-i18n="pc.terms.payment.label">Payment</dt>
+            <dd data-i18n="pc.terms.payment.value">Only after you test the result</dd>
+          </div>
+          <div class="terms__row">
+            <dt data-i18n="pc.terms.turnaround.label">Turnaround</dt>
+            <dd data-i18n="pc.terms.turnaround.value">Standard 24 hours</dd>
+          </div>
+          <div class="terms__row">
+            <dt data-i18n="pc.terms.diagnosis.label">Diagnosis</dt>
+            <dd data-i18n="pc.terms.diagnosis.value">Honest, before any work</dd>
+          </div>
+          <div class="terms__row">
+            <dt data-i18n="pc.terms.data.label">Your files</dt>
+            <dd data-i18n="pc.terms.data.value">Tell us what to keep before any reinstall</dd>
+          </div>
+          <div class="terms__row">
+            <dt data-i18n="pc.terms.area.label">Location</dt>
+            <dd data-i18n="pc.terms.area.value">Skopje</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="section container" aria-labelledby="pc-prices">
+        <h2 class="section__title" id="pc-prices" data-i18n="pc.price.title">Prices</h2>
+        <ul class="ledger">
+          <li class="ledger__row" data-mkd="1800" data-eur="29">
+            <div class="ledger__service">
+              <h3 class="ledger__name" id="svc-laptop" data-i18n="pc.price.laptop.name">Laptop deep clean and repaste</h3>
+              <p data-i18n="pc.price.clean.desc">Deep dust removal and fresh thermal paste.</p>
+              <p class="ledger__note" data-i18n="pc.price.clean.addon" data-mkd="600" data-eur="10">With a Windows install: +600 MKD / €10</p>
+            </div>
+            <p class="ledger__price price"><span class="price__mkd" data-money="mkd">1,800 MKD</span> <span class="price__eur" data-money="eur">€29</span></p>
+            <a class="button ledger__cta" data-wa="wa.pc" data-service="pc.price.laptop.name" aria-describedby="svc-laptop" href="https://wa.me/38975221452" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chat"/></svg>
+              <span data-i18n="common.ask">Ask</span>
+            </a>
+          </li>
+          <li class="ledger__row" data-mkd="1500" data-eur="24">
+            <div class="ledger__service">
+              <h3 class="ledger__name" id="svc-desktop" data-i18n="pc.price.desktop.name">PC deep clean and repaste</h3>
+              <p data-i18n="pc.price.clean.desc">Deep dust removal and fresh thermal paste.</p>
+              <p class="ledger__note" data-i18n="pc.price.clean.addon" data-mkd="600" data-eur="10">With a Windows install: +600 MKD / €10</p>
+            </div>
+            <p class="ledger__price price"><span class="price__mkd" data-money="mkd">1,500 MKD</span> <span class="price__eur" data-money="eur">€24</span></p>
+            <a class="button ledger__cta" data-wa="wa.pc" data-service="pc.price.desktop.name" aria-describedby="svc-desktop" href="https://wa.me/38975221452" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chat"/></svg>
+              <span data-i18n="common.ask">Ask</span>
+            </a>
+          </li>
+          <li class="ledger__row" data-mkd="800" data-eur="13">
+            <div class="ledger__service">
+              <h3 class="ledger__name" id="svc-os" data-i18n="pc.price.os.name">Clean OS setup and tuning</h3>
+              <p data-i18n="pc.price.os.desc">Clean Windows 11 install, drivers and speed tuning. Windows 10 for older hardware.</p>
+            </div>
+            <p class="ledger__price price"><span class="price__mkd" data-money="mkd">800 MKD</span> <span class="price__eur" data-money="eur">€13</span></p>
+            <a class="button ledger__cta" data-wa="wa.pc" data-service="pc.price.os.name" aria-describedby="svc-os" href="https://wa.me/38975221452" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chat"/></svg>
+              <span data-i18n="common.ask">Ask</span>
+            </a>
+          </li>
+          <li class="ledger__row" data-mkd="500" data-eur="8">
+            <div class="ledger__service">
+              <h3 class="ledger__name" id="svc-office" data-i18n="pc.price.office.name">Office setup</h3>
+              <p data-i18n="pc.price.office.desc">Office installed and ready to use.</p>
+            </div>
+            <p class="ledger__price price"><span class="price__mkd" data-money="mkd">500 MKD</span> <span class="price__eur" data-money="eur">€8</span></p>
+            <a class="button ledger__cta" data-wa="wa.pc" data-service="pc.price.office.name" aria-describedby="svc-office" href="https://wa.me/38975221452" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chat"/></svg>
+              <span data-i18n="common.ask">Ask</span>
+            </a>
+          </li>
+          <li class="ledger__row" data-mkd="1100" data-eur="18">
+            <div class="ledger__service">
+              <h3 class="ledger__name" id="svc-bundle" data-i18n="pc.price.bundle.name">Windows + Office bundle</h3>
+              <p data-i18n="pc.price.bundle.desc">Both set up together.</p>
+            </div>
+            <p class="ledger__price price"><span class="price__mkd" data-money="mkd">1,100 MKD</span> <span class="price__eur" data-money="eur">€18</span></p>
+            <a class="button ledger__cta" data-wa="wa.pc" data-service="pc.price.bundle.name" aria-describedby="svc-bundle" href="https://wa.me/38975221452" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chat"/></svg>
+              <span data-i18n="common.ask">Ask</span>
+            </a>
+          </li>
+        </ul>
+        <p class="footnote" data-i18n="pc.price.licence">Windows and Office licences are not included.</p>
+      </section>
+
+      <section class="section container" aria-labelledby="pc-steps">
+        <h2 class="section__title" id="pc-steps" data-i18n="common.steps">How it works</h2>
+        <ol class="steps">
+          <li class="steps__item">
+            <span class="steps__index" aria-hidden="true">01</span>
+            <h3 class="steps__title" data-i18n="pc.steps.1.title">Message the model and issue</h3>
+            <p data-i18n="pc.steps.1.body">Reach out on WhatsApp or Instagram DM.</p>
+          </li>
+          <li class="steps__item">
+            <span class="steps__index" aria-hidden="true">02</span>
+            <h3 class="steps__title" data-i18n="pc.steps.2.title">Get a clear quote</h3>
+            <p data-i18n="pc.steps.2.body">An estimate in MKD and EUR before we start.</p>
+          </li>
+          <li class="steps__item">
+            <span class="steps__index" aria-hidden="true">03</span>
+            <h3 class="steps__title" data-i18n="pc.steps.3.title">Drop off in Skopje</h3>
+            <p data-i18n="pc.steps.3.body">We send the exact location after booking.</p>
+          </li>
+          <li class="steps__item">
+            <span class="steps__index" aria-hidden="true">04</span>
+            <h3 class="steps__title" data-i18n="pc.steps.4.title">Test and pay on pickup</h3>
+            <p data-i18n="pc.steps.4.body">Standard turnaround is 24 hours.</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Slot: hardware gallery. Add only with real before/after photos of jobs you did. -->
+      <!-- Slot: customer reviews. Add only with real, attributable reviews and permission to publish. -->
+    </div>
+
+    <!-- Track B: QR menus and web apps -->
+    <div class="panel" id="panel-qr" role="tabpanel" aria-labelledby="tab-qr">
+      <section class="hero container" aria-labelledby="qr-title">
+        <div class="hero__copy">
+          <h1 class="hero__title" id="qr-title" data-i18n="qr.hero.title">A QR menu your guests open in seconds.</h1>
+          <p class="hero__lead" data-i18n="qr.hero.lead">Mobile menus and web catalogs for cafés and local businesses in Skopje. Send us your menu and see a free live demo.</p>
+          <div class="actions">
+            <a class="button button--primary desktop-only" data-wa="wa.general.qr" href="https://wa.me/38975221452" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chat"/></svg>
+              <span data-i18n="common.whatsapp">Message on WhatsApp</span>
+            </a>
+            <a class="button" href="viber://chat?number=%2B38975221452">
+              <svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i-phone"/></svg>
+              <span>Viber</span>
+            </a>
+            <a class="button" href="https://ig.me/m/kasio_it" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i-instagram"/></svg>
+              <span>Instagram DM</span>
+            </a>
+          </div>
+        </div>
+
+        <dl class="terms">
+          <div class="terms__row terms__row--lead">
+            <dt data-i18n="qr.terms.launch.label">Launch</dt>
+            <dd data-i18n="qr.terms.launch.value">48 hours</dd>
+          </div>
+          <div class="terms__row">
+            <dt data-i18n="qr.terms.demo.label">Demo</dt>
+            <dd data-i18n="qr.terms.demo.value">Free live demo</dd>
+          </div>
+          <div class="terms__row">
+            <dt data-i18n="qr.terms.loading.label">Speed</dt>
+            <dd data-i18n="qr.terms.loading.value">Instant mobile loading</dd>
+          </div>
+          <div class="terms__row">
+            <dt data-i18n="qr.terms.app.label">App</dt>
+            <dd data-i18n="qr.terms.app.value">No app needed</dd>
+          </div>
+          <div class="terms__row">
+            <dt data-i18n="qr.terms.audience.label">Made for</dt>
+            <dd data-i18n="qr.terms.audience.value">Skopje cafés and businesses</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="section container" aria-labelledby="qr-prices">
+        <h2 class="section__title" id="qr-prices" data-i18n="qr.price.title">Plans</h2>
+        <ul class="ledger">
+          <li class="ledger__row" data-mkd="4500" data-eur="73">
+            <div class="ledger__service">
+              <h3 class="ledger__name" id="svc-annual" data-i18n="qr.price.annual.name">Annual all-in</h3>
+              <p class="ledger__badge" data-i18n="qr.price.annual.badge">Best value</p>
+              <p data-i18n="qr.price.annual.desc">Year 1: custom mobile menu, QR codes and 12 months of hosting.</p>
+              <p class="ledger__note" data-i18n="qr.price.annual.note" data-mkd="3500" data-eur="57">Renews at 3,500 MKD / €57 per year.</p>
+            </div>
+            <p class="ledger__price price"><span class="price__mkd" data-money="mkd">4,500 MKD</span> <span class="price__eur" data-money="eur">€73</span></p>
+            <a class="button ledger__cta" data-wa="wa.qr" data-service="qr.price.annual.name" aria-describedby="svc-annual" href="https://wa.me/38975221452" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chat"/></svg>
+              <span data-i18n="common.ask">Ask</span>
+            </a>
+          </li>
+          <li class="ledger__row" data-mkd="1500" data-eur="24" data-recurring-mkd="500" data-recurring-eur="8">
+            <div class="ledger__service">
+              <h3 class="ledger__name" id="svc-monthly" data-i18n="qr.price.monthly.name">Monthly flexible plan</h3>
+              <p data-i18n="qr.price.monthly.desc">One-time setup, then hosting and updates every month.</p>
+              <p class="ledger__note" data-i18n="qr.price.monthly.note" data-mkd="500" data-eur="8">Then 500 MKD / €8 per month.</p>
+            </div>
+            <p class="ledger__price price"><span class="price__mkd" data-money="mkd">1,500 MKD</span> <span class="price__eur" data-money="eur">€24</span> <span class="price__unit" data-i18n="qr.price.monthly.setup">one-time setup</span></p>
+            <a class="button ledger__cta" data-wa="wa.monthly" data-service="qr.price.monthly.name" aria-describedby="svc-monthly" href="https://wa.me/38975221452" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chat"/></svg>
+              <span data-i18n="common.ask">Ask</span>
+            </a>
+          </li>
+          <li class="ledger__row">
+            <div class="ledger__service">
+              <h3 class="ledger__name" id="svc-custom" data-i18n="qr.price.custom.name">Custom web catalogs and sites</h3>
+              <p data-i18n="qr.price.custom.desc">Fast mobile-first catalogs and web apps for local brands.</p>
+            </div>
+            <p class="ledger__price price"><span class="price__mkd" data-i18n="qr.price.custom.price">Custom quote</span></p>
+            <a class="button ledger__cta" data-wa="wa.quote" data-service="qr.price.custom.name" aria-describedby="svc-custom" href="https://wa.me/38975221452" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chat"/></svg>
+              <span data-i18n="common.ask">Ask</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section container" aria-labelledby="qr-steps">
+        <h2 class="section__title" id="qr-steps" data-i18n="common.steps">How it works</h2>
+        <ol class="steps">
+          <li class="steps__item">
+            <span class="steps__index" aria-hidden="true">01</span>
+            <h3 class="steps__title" data-i18n="qr.steps.1.title">Send your menu and logo</h3>
+            <p data-i18n="qr.steps.1.body">Photos, a PDF or a price list on WhatsApp.</p>
+          </li>
+          <li class="steps__item">
+            <span class="steps__index" aria-hidden="true">02</span>
+            <h3 class="steps__title" data-i18n="qr.steps.2.title">Test it live on your phone</h3>
+            <p data-i18n="qr.steps.2.body">Review the real mobile menu before launch.</p>
+          </li>
+          <li class="steps__item">
+            <span class="steps__index" aria-hidden="true">03</span>
+            <h3 class="steps__title" data-i18n="qr.steps.3.title">Get print-ready QR codes</h3>
+            <p data-i18n="qr.steps.3.body">Custom QR files for tables and stands.</p>
+          </li>
+          <li class="steps__item">
+            <span class="steps__index" aria-hidden="true">04</span>
+            <h3 class="steps__title" data-i18n="qr.steps.4.title">Update whenever you need</h3>
+            <p data-i18n="qr.steps.4.body">Message us to change items or prices.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section container" aria-labelledby="qr-projects">
+        <h2 class="section__title" id="qr-projects" data-i18n="qr.projects.title">Live work</h2>
+        <div class="showcase">
+          <article class="project project--wide">
+            <div class="project__frame">
+              <img src="./assets/tosca-preview.webp" width="1193" height="715" loading="lazy" decoding="async" alt="Screenshot of the Tosca Parfume catalog" data-i18n-attr="alt:qr.projects.tosca.alt">
+            </div>
+            <h3 class="project__name">Tosca Parfume</h3>
+            <p data-i18n="qr.projects.tosca.desc">Custom trilingual perfume catalog with WhatsApp checkout.</p>
+            <a class="text-link" href="https://toscaparfume.com" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="qr.projects.tosca.link">Visit toscaparfume.com</span>
+              <svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i-external"/></svg>
+            </a>
+          </article>
+          <article class="project project--tall">
+            <div class="project__frame">
+              <img src="./assets/burgerzone-preview.webp" width="800" height="1000" loading="lazy" decoding="async" alt="Screenshot of the Burger Zone demo menu" data-i18n-attr="alt:qr.projects.burger.alt">
+            </div>
+            <h3 class="project__name">Burger Zone</h3>
+            <p data-i18n="qr.projects.burger.desc">Demo project, built for phones: a fast QR menu that opens on scan, with no PDF and no app.</p>
+            <a class="text-link" href="https://kasamibishi.github.io/BurgerZone/" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="qr.projects.burger.link">Open the demo menu</span>
+              <svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i-external"/></svg>
+            </a>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <section class="section contact container" aria-labelledby="contact-title">
+      <div>
+        <h2 class="section__title" id="contact-title" data-i18n="contact.title">Message Kasio IT</h2>
+        <p data-i18n="contact.body">Use WhatsApp, Viber or Instagram, whichever you already have.</p>
+        <p class="contact__number">+389 75 221 452</p>
+      </div>
+      <div class="actions">
+        <a class="button button--primary desktop-only" data-wa="wa.general" href="https://wa.me/38975221452" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chat"/></svg>
+          <span data-i18n="common.whatsapp">Message on WhatsApp</span>
+        </a>
+        <a class="button" href="viber://chat?number=%2B38975221452">
+          <svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i-phone"/></svg>
+          <span>Viber</span>
+        </a>
+        <a class="button" href="https://www.instagram.com/kasio_it/" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i-instagram"/></svg>
+          <span>@kasio_it</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p data-i18n="footer.location">Kasio IT, Skopje</p>
+  </footer>
+
+  <div class="action-bar">
+    <a class="button button--primary" data-wa="wa.general" href="https://wa.me/38975221452" target="_blank" rel="noopener noreferrer">
+      <svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chat"/></svg>
+      <span data-i18n="common.whatsapp">Message on WhatsApp</span>
+    </a>
+  </div>
+</body>
+</html>

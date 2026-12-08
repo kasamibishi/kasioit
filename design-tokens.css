@@ -1,0 +1,98 @@
+/*
+ * Kasio IT design tokens.
+ * Values only. No selectors other than :root and the media queries that re-declare tokens.
+ *
+ * Contrast (WCAG 2.x), on canvas / on surface:
+ *   ink            18.20 / 17.00
+ *   ink-muted       7.63 /  7.13
+ *   accent          9.47 /  8.84
+ *   border-control  3.62 /  3.38   passes 3:1 for UI component boundaries
+ *   border-hairline 1.35 /  1.27   decorative dividers only
+ *   on-accent over accent: 9.47    (white over accent is 2.07 and fails)
+ */
+
+:root {
+  color-scheme: dark;
+
+  /* Color: surfaces and lines */
+  --color-canvas: #080c14;
+  --color-surface: #0e1522;
+  --color-border-hairline: #1e2a3d;
+  --color-border-control: #5b6b85; /* buttons, tabs, language switch */
+
+  /* Color: text */
+  --color-ink: #f4f7fa;
+  --color-ink-muted: #94a3b8;
+
+  /* Color: accent. Primary CTA, active tab, price. Nothing else. */
+  --color-accent: #00c2ff;
+  --color-accent-hover: #33ceff;
+  --color-on-accent: #080c14;
+
+  /* Focus ring is ink, so the accent keeps its three jobs */
+  --color-focus: #f4f7fa;
+  --focus-width: 2px;
+  --focus-offset: 3px;
+
+  /* Type families (both ship Cyrillic, including ѓ ќ ѕ џ љ њ) */
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  /* Type scale. Display is capped so long MK/SQ words fit a 390px screen. */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.1875rem;
+  --text-xl: clamp(1.375rem, 1.2rem + 0.75vw, 1.75rem);
+  --text-display: clamp(1.875rem, 1.2rem + 2.9vw, 3.5rem);
+  --text-price: clamp(1.25rem, 1.1rem + 0.6vw, 1.625rem);
+
+  --leading-tight: 1.12;
+  --leading-snug: 1.35;
+  --leading-body: 1.6;
+
+  --tracking-display: -0.015em;
+  --measure: 62ch;
+
+  /* Space: 4px base */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+
+  --space-section: clamp(3rem, 2rem + 4vw, 6rem);
+  --gutter: clamp(1rem, 0.4rem + 2.5vw, 2.5rem);
+
+  /* Layout */
+  --container-max: 72rem;
+  --header-height: 4rem;
+  --tap-target: 2.75rem; /* 44px */
+  --action-bar-height: 4.25rem; /* mobile sticky WhatsApp bar */
+
+  /* Shape: small radius on controls only, none on ledgers. No shadow tokens. */
+  --radius-control: 3px;
+  --border-width: 1px;
+
+  /* Icons */
+  --icon-sm: 1rem;
+  --icon-md: 1.25rem;
+
+  /* Motion: color feedback only */
+  --duration-fast: 120ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+  }
+}
